@@ -1,8 +1,7 @@
 ---
-slug: identity/USER
 type: identity
 title: Who the user is
-updated: 2026-04-27
+updated: 2026-04-28
 ---
 
 # USER.md — Anirudh

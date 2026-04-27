@@ -1,8 +1,7 @@
 ---
-slug: identity/ACCESS_POLICY
 type: identity
 title: Who can do what
-updated: 2026-04-27
+updated: 2026-04-28
 ---
 
 # ACCESS_POLICY.md

@@ -1,8 +1,7 @@
 ---
-slug: identity/SOUL
 type: identity
 title: The org's soul
-updated: 2026-04-27
+updated: 2026-04-28
 ---
 
 # SOUL.md — Anirudhs Org

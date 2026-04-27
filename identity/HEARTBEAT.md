@@ -1,8 +1,7 @@
 ---
-slug: identity/HEARTBEAT
 type: identity
 title: The org's cadence
-updated: 2026-04-27
+updated: 2026-04-28
 ---
 
 # HEARTBEAT.md
